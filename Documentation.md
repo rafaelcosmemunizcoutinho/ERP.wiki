@@ -1,6 +1,8 @@
 # Language and technologies (database, framework, …)
-* Backand construido em C# (ide: visual studio community).
+* Backend construido em C# (ide: visual studio community).
+* Frontend built in own ide.
 * Banco de dados utilizado: PostgresSql.
+* It is an offline system, connection with the bank locally.
 
 ### Modelo conceitual:
 

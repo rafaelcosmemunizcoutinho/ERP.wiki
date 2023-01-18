@@ -1,3 +1,7 @@
+### This work was carried out individually, therefore, all tasks performed were carried out by myself.
+
+* Repository created on December 5, 2022 (Kick-off)
+
 ### Unworked Items in the Backlog:
 ![backlog_de_produtos](https://user-images.githubusercontent.com/109153638/213051153-af2f6338-c767-4e42-8bbc-22910de9032f.PNG)
 

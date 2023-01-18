@@ -3,6 +3,7 @@
 * Frontend built in own ide.
 * Banco de dados utilizado: PostgresSql.
 * It is an offline system, connection with the bank locally.
+* Ferramenta de versionamento: sourcetree
 
 ### Modelo conceitual:
 
